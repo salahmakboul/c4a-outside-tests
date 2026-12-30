@@ -1,0 +1,14 @@
+name: settles
+on: {push: {paths: [".github/workflows/settles.yml"]}, workflow_dispatch: }
+permissions: {}
+jobs:
+  kit:
+    strategy: {fail-fast: false, matrix: {os: [ubuntu-latest, windows-latest], suite: [test_crash_matrix, test_settles, test_c4a_kit, test_formal_trace]}}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: git clone -q https://github.com/salahmakboul/call4agents c4a && cd c4a && git checkout -q 59c449a4fdc4dfae13e52634ef4f8b390bed8871 && python -m pip install -q -e .
+      - run: cd c4a && python -m tests.${{ matrix.suite }}
+        env: {PYTHONUTF8: "1"}
