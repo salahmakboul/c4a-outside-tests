@@ -1,0 +1,130 @@
+{"case": "claim without expiry, its holder dies before sending", "run": 0, "commits": 0, "amounts": [], "claims": [], "workers": ["claimed, killed", "stop: claimed by another worker"]}
+{"case": "claim without expiry, its holder dies before sending", "run": 1, "commits": 0, "amounts": [], "claims": [], "workers": ["claimed, killed", "stop: claimed by another worker"]}
+{"case": "claim without expiry, its holder dies before sending", "run": 2, "commits": 0, "amounts": [], "claims": [], "workers": ["claimed, killed", "stop: claimed by another worker"]}
+{"case": "claim without expiry, its holder dies before sending", "run": 3, "commits": 0, "amounts": [], "claims": [], "workers": ["claimed, killed", "stop: claimed by another worker"]}
+{"case": "claim without expiry, its holder dies before sending", "run": 4, "commits": 0, "amounts": [], "claims": [], "workers": ["claimed, killed", "stop: claimed by another worker"]}
+{"case": "claim without expiry, its holder dies before sending", "run": 5, "commits": 0, "amounts": [], "claims": [], "workers": ["claimed, killed", "stop: claimed by another worker"]}
+{"case": "claim without expiry, its holder dies before sending", "run": 6, "commits": 0, "amounts": [], "claims": [], "workers": ["claimed, killed", "stop: claimed by another worker"]}
+{"case": "claim without expiry, its holder dies before sending", "run": 7, "commits": 0, "amounts": [], "claims": [], "workers": ["claimed, killed", "stop: claimed by another worker"]}
+{"case": "claim without expiry, its holder dies before sending", "run": 8, "commits": 0, "amounts": [], "claims": [], "workers": ["claimed, killed", "stop: claimed by another worker"]}
+{"case": "claim without expiry, its holder dies before sending", "run": 9, "commits": 0, "amounts": [], "claims": [], "workers": ["claimed, killed", "stop: claimed by another worker"]}
+{"case": "claim with expiry, its holder dies before sending", "run": 0, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, killed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder dies before sending", "run": 1, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, killed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder dies before sending", "run": 2, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, killed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder dies before sending", "run": 3, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, killed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder dies before sending", "run": 4, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, killed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder dies before sending", "run": 5, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, killed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder dies before sending", "run": 6, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, killed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder dies before sending", "run": 7, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, killed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder dies before sending", "run": 8, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, killed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder dies before sending", "run": 9, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, killed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder dies after sending", "run": 0, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, killed", "stop: committed"]}
+{"case": "claim with expiry, its holder dies after sending", "run": 1, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, killed", "stop: committed"]}
+{"case": "claim with expiry, its holder dies after sending", "run": 2, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, killed", "stop: committed"]}
+{"case": "claim with expiry, its holder dies after sending", "run": 3, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, killed", "stop: committed"]}
+{"case": "claim with expiry, its holder dies after sending", "run": 4, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, killed", "stop: committed"]}
+{"case": "claim with expiry, its holder dies after sending", "run": 5, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, killed", "stop: committed"]}
+{"case": "claim with expiry, its holder dies after sending", "run": 6, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, killed", "stop: committed"]}
+{"case": "claim with expiry, its holder dies after sending", "run": 7, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, killed", "stop: committed"]}
+{"case": "claim with expiry, its holder dies after sending", "run": 8, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, killed", "stop: committed"]}
+{"case": "claim with expiry, its holder dies after sending", "run": 9, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, killed", "stop: committed"]}
+{"case": "claim with expiry, its holder is only slow and sends after the next one", "run": 0, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder is only slow and sends after the next one", "run": 1, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder is only slow and sends after the next one", "run": 2, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder is only slow and sends after the next one", "run": 3, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder is only slow and sends after the next one", "run": 4, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder is only slow and sends after the next one", "run": 5, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder is only slow and sends after the next one", "run": 6, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder is only slow and sends after the next one", "run": 7, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder is only slow and sends after the next one", "run": 8, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "claim with expiry, its holder is only slow and sends after the next one", "run": 9, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again after the pause", "run": 0, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, stop: lost the claim", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again after the pause", "run": 1, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, stop: lost the claim", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again after the pause", "run": 2, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, stop: lost the claim", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again after the pause", "run": 3, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, stop: lost the claim", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again after the pause", "run": 4, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, stop: lost the claim", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again after the pause", "run": 5, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, stop: lost the claim", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again after the pause", "run": 6, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, stop: lost the claim", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again after the pause", "run": 7, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, stop: lost the claim", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again after the pause", "run": 8, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, stop: lost the claim", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again after the pause", "run": 9, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, stop: lost the claim", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again, and the pause comes after the check", "run": 0, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again, and the pause comes after the check", "run": 1, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again, and the pause comes after the check", "run": 2, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again, and the pause comes after the check", "run": 3, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again, and the pause comes after the check", "run": 4, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again, and the pause comes after the check", "run": 5, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again, and the pause comes after the check", "run": 6, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again, and the pause comes after the check", "run": 7, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again, and the pause comes after the check", "run": 8, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the holder checks its claim again, and the pause comes after the check", "run": 9, "commits": 2, "amounts": [10, 10], "claims": [2, 1], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number", "run": 0, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, sent: old claim refused", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number", "run": 1, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, sent: old claim refused", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number", "run": 2, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, sent: old claim refused", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number", "run": 3, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, sent: old claim refused", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number", "run": 4, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, sent: old claim refused", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number", "run": 5, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, sent: old claim refused", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number", "run": 6, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, sent: old claim refused", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number", "run": 7, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, sent: old claim refused", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number", "run": 8, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, sent: old claim refused", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number", "run": 9, "commits": 1, "amounts": [10], "claims": [2], "workers": ["claimed, sent: old claim refused", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number, but the old holder sends first", "run": 0, "commits": 2, "amounts": [10, 10], "claims": [1, 2], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number, but the old holder sends first", "run": 1, "commits": 2, "amounts": [10, 10], "claims": [1, 2], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number, but the old holder sends first", "run": 2, "commits": 2, "amounts": [10, 10], "claims": [1, 2], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number, but the old holder sends first", "run": 3, "commits": 2, "amounts": [10, 10], "claims": [1, 2], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number, but the old holder sends first", "run": 4, "commits": 2, "amounts": [10, 10], "claims": [1, 2], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number, but the old holder sends first", "run": 5, "commits": 2, "amounts": [10, 10], "claims": [1, 2], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number, but the old holder sends first", "run": 6, "commits": 2, "amounts": [10, 10], "claims": [1, 2], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number, but the old holder sends first", "run": 7, "commits": 2, "amounts": [10, 10], "claims": [1, 2], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number, but the old holder sends first", "run": 8, "commits": 2, "amounts": [10, 10], "claims": [1, 2], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the server refuses an older claim number, but the old holder sends first", "run": 9, "commits": 2, "amounts": [10, 10], "claims": [1, 2], "workers": ["claimed, sent: committed", "claimed, sent: committed"]}
+{"case": "the same, and the server reserves the operation ID on arrival", "run": 0, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed", "claimed, sent: duplicate"]}
+{"case": "the same, and the server reserves the operation ID on arrival", "run": 1, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed", "claimed, sent: duplicate"]}
+{"case": "the same, and the server reserves the operation ID on arrival", "run": 2, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed", "claimed, sent: duplicate"]}
+{"case": "the same, and the server reserves the operation ID on arrival", "run": 3, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed", "claimed, sent: duplicate"]}
+{"case": "the same, and the server reserves the operation ID on arrival", "run": 4, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed", "claimed, sent: duplicate"]}
+{"case": "the same, and the server reserves the operation ID on arrival", "run": 5, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed", "claimed, sent: duplicate"]}
+{"case": "the same, and the server reserves the operation ID on arrival", "run": 6, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed", "claimed, sent: duplicate"]}
+{"case": "the same, and the server reserves the operation ID on arrival", "run": 7, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed", "claimed, sent: duplicate"]}
+{"case": "the same, and the server reserves the operation ID on arrival", "run": 8, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed", "claimed, sent: duplicate"]}
+{"case": "the same, and the server reserves the operation ID on arrival", "run": 9, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed", "claimed, sent: duplicate"]}
+{"case": "another operation B is done; status is about the whole server", "run": 0, "commits": 0, "amounts": [], "claims": [], "workers": ["stop: committed"]}
+{"case": "another operation B is done; status is about the whole server", "run": 1, "commits": 0, "amounts": [], "claims": [], "workers": ["stop: committed"]}
+{"case": "another operation B is done; status is about the whole server", "run": 2, "commits": 0, "amounts": [], "claims": [], "workers": ["stop: committed"]}
+{"case": "another operation B is done; status is about the whole server", "run": 3, "commits": 0, "amounts": [], "claims": [], "workers": ["stop: committed"]}
+{"case": "another operation B is done; status is about the whole server", "run": 4, "commits": 0, "amounts": [], "claims": [], "workers": ["stop: committed"]}
+{"case": "another operation B is done; status is about the whole server", "run": 5, "commits": 0, "amounts": [], "claims": [], "workers": ["stop: committed"]}
+{"case": "another operation B is done; status is about the whole server", "run": 6, "commits": 0, "amounts": [], "claims": [], "workers": ["stop: committed"]}
+{"case": "another operation B is done; status is about the whole server", "run": 7, "commits": 0, "amounts": [], "claims": [], "workers": ["stop: committed"]}
+{"case": "another operation B is done; status is about the whole server", "run": 8, "commits": 0, "amounts": [], "claims": [], "workers": ["stop: committed"]}
+{"case": "another operation B is done; status is about the whole server", "run": 9, "commits": 0, "amounts": [], "claims": [], "workers": ["stop: committed"]}
+{"case": "another operation B is done; status is about operation A", "run": 0, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed"]}
+{"case": "another operation B is done; status is about operation A", "run": 1, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed"]}
+{"case": "another operation B is done; status is about operation A", "run": 2, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed"]}
+{"case": "another operation B is done; status is about operation A", "run": 3, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed"]}
+{"case": "another operation B is done; status is about operation A", "run": 4, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed"]}
+{"case": "another operation B is done; status is about operation A", "run": 5, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed"]}
+{"case": "another operation B is done; status is about operation A", "run": 6, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed"]}
+{"case": "another operation B is done; status is about operation A", "run": 7, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed"]}
+{"case": "another operation B is done; status is about operation A", "run": 8, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed"]}
+{"case": "another operation B is done; status is about operation A", "run": 9, "commits": 1, "amounts": [10], "claims": [1], "workers": ["claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares only the ID", "run": 0, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: duplicate", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares only the ID", "run": 1, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: duplicate", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares only the ID", "run": 2, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: duplicate", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares only the ID", "run": 3, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: duplicate", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares only the ID", "run": 4, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: duplicate", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares only the ID", "run": 5, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: duplicate", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares only the ID", "run": 6, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: duplicate", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares only the ID", "run": 7, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: duplicate", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares only the ID", "run": 8, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: duplicate", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares only the ID", "run": 9, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: duplicate", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares ID and amount", "run": 0, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: conflict", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares ID and amount", "run": 1, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: conflict", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares ID and amount", "run": 2, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: conflict", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares ID and amount", "run": 3, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: conflict", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares ID and amount", "run": 4, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: conflict", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares ID and amount", "run": 5, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: conflict", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares ID and amount", "run": 6, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: conflict", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares ID and amount", "run": 7, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: conflict", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares ID and amount", "run": 8, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: conflict", "claimed, sent: committed"]}
+{"case": "same ID, other amount; the server compares ID and amount", "run": 9, "commits": 1, "amounts": [20], "claims": [2], "workers": ["claimed, sent: conflict", "claimed, sent: committed"]}

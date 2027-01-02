@@ -1,5 +1,5 @@
 name: lab
-on: [push, workflow_dispatch]
+on: {push: {paths: [".github/workflows/lab.yml"]}, workflow_dispatch: }
 permissions: {}
 jobs:
   guard-bench:
@@ -15,14 +15,14 @@ jobs:
           git clone -q https://github.com/Ravjot03/guard-bench gb && cd gb && git checkout -q $SHA
           python -m venv ../v8 && ../v8/bin/pip install -q --require-hashes -r requirements.lock && ../v8/bin/pip install -q --no-deps -e .
           cp -r . ../gb10 && cd ../gb10
-          python -m venv ../v10 && ../v10/bin/pip install -q --require-hashes -r requirements.lock && ../v10/bin/pip install -q --no-deps -e . "call4agents==0.10.0"
+          python -m venv ../v10 && ../v10/bin/pip install -q --require-hashes -r requirements.lock && ../v10/bin/pip install -q --no-deps -e . "call4agents==0.13.0"
           ATTR=$(../v10/bin/python -c "import dataclasses; from guardbench.world.models import Order; print(dataclasses.fields(Order)[-1].name)")
           sed "s/__dict__\[REFUNDED\]/$ATTR/" ../lab/guardbench_request.py > src/guardbench/guards/c4a_request.py
           sed -i 's/^    "call4agents": "call4agents",$/    "call4agents": "call4agents",\n    "call4agents-request": "c4a_request",/; s/"agentraas": "agentraas", "call4agents": "call4agents"}/"agentraas": "agentraas", "call4agents": "call4agents", "call4agents-request": "call4agents"}/' src/guardbench/guards/base.py
           grep -n "call4agents" src/guardbench/guards/base.py; grep -n "$ATTR" src/guardbench/guards/c4a_request.py
       - name: control, their own table with 0.8.0
         run: cd gb && ../v8/bin/guardbench matrix --include-own --check | tee ../control.txt
-      - name: 0.10.0, their adapter and the request adapter
+      - name: 0.13.0, their adapter and the request adapter
         if: always()
         run: |
           cd gb10 && ../v10/bin/guardbench matrix --setups langgraph,call4agents,call4agents-request --out-json ../m10.json --out-md ../m10.md
@@ -55,7 +55,7 @@ jobs:
           pip install -q uv
           git clone -q https://github.com/MrKuros/harness-tester ht && cd ht && git checkout -q $SHA
           python ../lab/ht_patch.py examples/langgraph/harness.py
-          echo "call4agents==0.10.0" >> examples/langgraph/requirements.txt
+          echo "call4agents==0.13.0" >> examples/langgraph/requirements.txt
           mkdir -p conformance && python ../lab/ht_matrix.py conformance/c4a.json
           uv sync -q
           timeout 2100 uv run harness-tester matrix conformance/c4a.json --out ../out --jobs 4 --shrink-budget 40 || echo "exit $?"

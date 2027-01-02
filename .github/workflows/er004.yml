@@ -1,0 +1,27 @@
+name: er004
+on: {push: {paths: ["er004/**", ".github/workflows/er004.yml"]}, workflow_dispatch: }
+permissions: {}
+jobs:
+  fixtures:
+    strategy: {fail-fast: false, matrix: {os: [ubuntu-latest, windows-latest]}}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    env: {PYTHONUTF8: "1"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python er004/claims.py 10 claims.jsonl
+      - run: python er004/two_recoveries.py 10
+      - uses: actions/upload-artifact@v4
+        with: {name: "er004-${{ matrix.os }}", path: claims.jsonl}
+  brapai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -m pip install -q brapai==0.2.2 && python -m pip freeze
+      - run: brapai check
+      - run: brapai demo --no-color

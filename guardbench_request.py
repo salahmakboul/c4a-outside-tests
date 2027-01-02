@@ -1,4 +1,4 @@
-"""Adapter for call4agents 0.10.0 with one action per request (`request=True`), same interface as the bench's own adapters.
+"""Adapter for call4agents 0.13.0 with one action per request (`request=True`), same interface as the bench's own adapters.
 default: request=True + same=, nothing else (no lookup). keyed: the whole recipe docs/recipes/one_request.md.
 That recipe was written AFTER reading guard-bench's scenarios."""
 import os
