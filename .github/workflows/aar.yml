@@ -1,0 +1,15 @@
+name: aar
+on: {push: {paths: ["aar/**", ".github/workflows/aar.yml"]}, workflow_dispatch: }
+permissions: {}
+jobs:
+  trial:
+    strategy: {fail-fast: false, matrix: {os: [ubuntu-latest, windows-latest]}}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q "git+https://github.com/MrRex168/agent-action-runtime@7f090766bfe87d337a0a734675a6472113fb55f7"
+      - run: python aar/trial.py
