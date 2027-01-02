@@ -1,0 +1,21 @@
+name: aip63
+on: {push: {paths: ["aip63/**", ".github/workflows/aip63.yml"]}, workflow_dispatch: }
+permissions: {}
+jobs:
+  trial:
+    strategy: {fail-fast: false, matrix: {patched: ["no", "yes"]}}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false, path: lab}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: |
+          git clone -q https://github.com/zach-blumenfeld/aip aip && cd aip && git checkout -q 559d1f948ab50116ced42c84044c03291f2adcd5
+          pip install -q uv && uv sync -q --group dev
+          if [ "${{ matrix.patched }}" = yes ]; then python ../lab/aip63/claim.patch.py src/aip/sdk.py; git diff; fi
+          .venv/bin/aip --version
+      - run: python lab/aip63/trial.py "$PWD/aip/.venv/bin/aip" "patched=${{ matrix.patched }}"
+      - run: cd aip && uv run pytest -q 2>&1 | tail -15
+        if: always()
